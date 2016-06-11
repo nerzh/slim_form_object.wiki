@@ -1,2 +1,5 @@
 For example you have some model, e.g. User, BillingAddress, ShippingAddress, Country and you want to create this form
 ![the example of settings form object](http://inclouds.com.ua/example_settings.png)
+
+models have the attributes, example:
+
