@@ -2,4 +2,4 @@ For example you have some model, e.g. User, BillingAddress, ShippingAddress, Cou
 ![the example of settings form object](http://inclouds.com.ua/example_settings.png)
 
 models have the attributes, example:
-
+![the example of settings form object](http://inclouds.com.ua/example_attributes.png)
