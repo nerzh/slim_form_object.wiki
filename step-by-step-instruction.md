@@ -67,7 +67,7 @@ end
 class SettingsController < ApplicationController
 
   def show
-    @setting = FormSettings.new(current_user)
+    @settings = FormSettings.new(current_user)
   end
 
   def update
