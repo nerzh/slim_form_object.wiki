@@ -1,1 +1,1 @@
-## Gem Slim Form Object [![Gem Version](https://badge.fury.io/rb/slim_form_object.svg)](https://badge.fury.io/rb/slim_form_object)
+### Gem Slim Form Object [![Gem Version](https://badge.fury.io/rb/slim_form_object.svg)](https://badge.fury.io/rb/slim_form_object)
