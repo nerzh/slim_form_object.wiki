@@ -65,7 +65,6 @@ end
 
 ```ruby
 class SettingsController < ApplicationController
-  before_action :authenticate_user!
 
   def show
     @setting = FormSettings.new(current_user)
@@ -79,5 +78,6 @@ class SettingsController < ApplicationController
       render action: "show"
     end
   end
+
 end
 ```
