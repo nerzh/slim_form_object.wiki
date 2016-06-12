@@ -1,8 +1,11 @@
 For example you have some model, e.g. User, BillingAddress, ShippingAddress, Country and you want to create this form
-![the example of settings form object](http://inclouds.com.ua/example_of_settings.png)
+![the example of settings in html for form object](http://inclouds.com.ua/example_of_settings.png)
 
 models have the attributes, example:
-![the example of settings form object](http://inclouds.com.ua/attributes.png)
+![the example of model attributes](http://inclouds.com.ua/attributes.png)
+
+typically with such associations:
+![the example of typically associations of models](http://inclouds.com.ua/associations.png)
 1. ## Step: 1 - HTML Form (Haml)
 
 ![the example of settings form object](http://inclouds.com.ua/haml.png)
