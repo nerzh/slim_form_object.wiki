@@ -35,7 +35,7 @@ class FormSettings
 
   init_models User, BillingAddress, ShippingAddress, CreditCard
   validate :validation_models
-  set_model_name 'User'
+  set_model_name 'User'  #optional - by default will be :form_setting such the name of class self
 
   def initialize(current_user, params: {})
     self.user             = current_user
@@ -61,4 +61,23 @@ class FormSettings
   end
 end
 ```
+## Step: 3 - class of controller
 
+```ruby
+class SettingsController < ApplicationController
+  before_action :authenticate_user!
+
+  def show
+    @setting = FormSettings.new(current_user)
+  end
+
+  def update
+    settings = SettingsForm.new(current_user, params: params).apply_parameters
+    if settings.save
+      redirect_to root_path
+    else
+      render action: "show"
+    end
+  end
+end
+```
