@@ -6,7 +6,7 @@ models have the attributes, example:
 
 typically with such associations:
 ![the example of typically associations of models](http://inclouds.com.ua/associations.png)
-# 1. Step: 1 - HTML Form (Haml)
+## 1. Step: 1 - HTML Form (Haml)
 
 ![the example of settings form object](http://inclouds.com.ua/haml.png)
 
