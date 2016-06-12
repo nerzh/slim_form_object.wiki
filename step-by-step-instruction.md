@@ -67,12 +67,12 @@ end
 class SettingsController < ApplicationController
 
   def show
-    @settings = FormSettings.new(current_user)
+    @setting = FormSettings.new(current_user)
   end
 
   def update
-    settings = FormSettings.new(current_user, params: params).apply_parameters
-    if settings.save
+    setting = FormSettings.new(current_user, params: params).apply_parameters
+    if setting.save
       redirect_to root_path
     else
       render action: "show"
