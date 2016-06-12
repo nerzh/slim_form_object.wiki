@@ -72,11 +72,7 @@ class SettingsController < ApplicationController
 
   def update
     setting = FormSettings.new(current_user, params: params).apply_parameters
-    if setting.save
-      redirect_to root_path
-    else
-      render action: "show"
-    end
+    setting.save ? redirect_to(root_path) : render(action: "show")
   end
 
 end
