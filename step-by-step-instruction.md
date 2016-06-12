@@ -4,6 +4,10 @@ For example you have some model, e.g. User, BillingAddress, ShippingAddress, Cou
 models have the attributes, example:
 ![the example of settings form object](http://inclouds.com.ua/attributes.png)
 1. ## Step: 1 - HTML Form (Haml)
+
+![the example of settings form object](http://inclouds.com.ua/haml.png)
+
+
 ```yaml
 = form_for @setting, url: settings_path, method: 'PATCH', html: {} do |f|
   %settings
