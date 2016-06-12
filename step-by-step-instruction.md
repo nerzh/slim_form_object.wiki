@@ -14,11 +14,11 @@ So: **this naming should be to successfully if you want that  gem slim-form-obje
   e.g. **user** & **email** => **user_email** OR **billing_address** & **first_name** => **billing_address_first_name**
 * _**for collection with (multiple: false)**: you must to use a attribute name_model_id in your names of attributes:_
 
-_name_model & name_attribute_of_your_model_id => name_model_name_attribute_of_your_model_id_
+  _name_model & name_attribute_of_your_model_id => name_model_name_attribute_of_your_model_id_
 
   e.g. **billing_address** & **country_id** => **billing_address_country_id**
 * _**for collection with (multiple: true)**: you must to use a attribute name_model_ids in your names of attributes:_
 
-_name_model & name_attribute_of_your_model_ids => name_model_name_attribute_of_your_model_ids_
+  _name_model & name_attribute_of_your_model_ids => name_model_name_attribute_of_your_model_ids_
 
   e.g. **user** & **friend_ids** => **user_friend_ids**
