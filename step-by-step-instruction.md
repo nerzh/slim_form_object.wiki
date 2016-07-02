@@ -1,5 +1,6 @@
 For example you have some model, e.g. User, BillingAddress, ShippingAddress, Country, Friend and you want to create this form
 ![the example of settings in html for form object](http://inclouds.com.ua/example_of_settings.png)
+![](http://inclouds.com.ua/example_of_settings.png)
 
 models have the attributes, example:
 ![the example of model attributes](http://inclouds.com.ua/attributes.png)
