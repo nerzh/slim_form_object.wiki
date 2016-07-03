@@ -2,6 +2,7 @@ For example you have some model, e.g. User, BillingAddress, ShippingAddress, Cou
 ![](http://inclouds.com.ua/example_of_settings.png)
 models have the attributes, example:
 ![the example of model attributes](http://inclouds.com.ua/attributes.png)
+![](http://imageshack.com/a/img924/1204/EapWzI.png)
 
 typically with such associations:
 ![the example of typically associations of models](http://inclouds.com.ua/associations.png)
