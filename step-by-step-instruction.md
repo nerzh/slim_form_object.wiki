@@ -1,14 +1,13 @@
 For example you have some model, e.g. User, BillingAddress, ShippingAddress, Country, Friend and you want to create this form
-![](http://inclouds.com.ua/example_of_settings.png)
+![](http://imageshack.com/a/img924/6930/hvEV9q.png)
 models have the attributes, example:
-![the example of model attributes](http://inclouds.com.ua/attributes.png)
-![](http://imageshack.com/a/img924/1204/EapWzI.png)
+![the example of model attributes](http://imageshack.com/a/img924/1204/EapWzI.png)
 
 typically with such associations:
-![the example of typically associations of models](http://inclouds.com.ua/associations.png)
+![the example of typically associations of models](http://imageshack.com/a/img921/8233/VeeD3I.png)
 ## Step: 1 - HTML Form (Haml)
 
-![the example of settings form object](http://inclouds.com.ua/haml.png)
+![the example of settings form object](http://imageshack.com/a/img924/4715/H5YKvR.png)
 
 So: **this naming should be to successfully if you want that  gem slim-form-object save your models** 
 
