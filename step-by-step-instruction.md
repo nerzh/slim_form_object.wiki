@@ -1,5 +1,5 @@
 For example you have some model, e.g. User, BillingAddress, ShippingAddress, Country, Friend and you want to create this form
-![](http://imageshack.com/a/img924/6930/hvEV9q.png)
+![](https://github.com/woodcrust/slim_form_object/blob/master/readme_wiki/screen_web_forms.jpeg?raw=true)
 models have the attributes, example:
 ![the example of model attributes](https://github.com/woodcrust/slim_form_object/blob/master/readme_wiki/picture_model_attributes.jpeg?raw=true)
 
