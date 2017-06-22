@@ -1,7 +1,7 @@
 For example you have some model, e.g. User, BillingAddress, ShippingAddress, Country, Friend and you want to create this form
 ![](http://imageshack.com/a/img924/6930/hvEV9q.png)
 models have the attributes, example:
-![the example of model attributes](http://imageshack.com/a/img924/1204/EapWzI.png)
+![the example of model attributes](https://github.com/woodcrust/slim_form_object/blob/master/readme_wiki/picture_model_attributes.jpeg?raw=true)
 
 typically with such associations:
 ![the example of typically associations of models](https://github.com/woodcrust/slim_form_object/blob/master/readme_wiki/models.jpeg?raw=true)
