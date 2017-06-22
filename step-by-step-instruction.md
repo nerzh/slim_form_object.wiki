@@ -7,7 +7,7 @@ typically with such associations:
 ![the example of typically associations of models](http://imageshack.com/a/img921/8233/VeeD3I.png)
 ## Step: 1 - HTML Form (Haml)
 
-![the example of settings form object](http://imageshack.com/a/img924/4715/H5YKvR.png)
+![the example of settings form object](https://github.com/woodcrust/slim_form_object/blob/master/readme_wiki/settings_haml_form.png?raw=true)
 
 So: **this naming should be to successfully if you want that  gem slim-form-object save your models** 
 
@@ -48,10 +48,10 @@ class FormSettings < SlimFormObject::Base
 
   def parameters(params)
     return {} if params.empty?
-    params.require(:user).permit(billing_address: [:first_name, :last_name, :street, :city, :country_id, :zip, :phone], 
+    params.require(:user).permit(billing_address:  [:first_name, :last_name, :street, :city, :country_id, :zip, :phone], 
                                  shipping_address: [:first_name, :last_name, :street, :city, :country_id, :zip, :phone],
-                                 credit_card: [:number, :cvv, :exp_year, :exp_month, :first_name, :last_name],
-                                 user: [:email, :friend_ids] )
+                                 credit_card:      [:number, :cvv, :exp_year, :exp_month, :first_name, :last_name],
+                                 user:             [:email, :friend_ids] )
   end
 end
 ```
