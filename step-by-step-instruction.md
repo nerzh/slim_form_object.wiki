@@ -4,7 +4,7 @@ models have the attributes, example:
 ![the example of model attributes](http://imageshack.com/a/img924/1204/EapWzI.png)
 
 typically with such associations:
-![the example of typically associations of models](http://imageshack.com/a/img921/8233/VeeD3I.png)
+![the example of typically associations of models](https://github.com/woodcrust/slim_form_object/blob/master/readme_wiki/models.jpeg?raw=true)
 ## Step: 1 - HTML Form (Haml)
 
 ![the example of settings form object](https://github.com/woodcrust/slim_form_object/blob/master/readme_wiki/settings_haml_form.png?raw=true)
